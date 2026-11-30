@@ -133,6 +133,14 @@ canvas {
   margin-top: 18px;
 }
 
+.scores-note {
+  grid-column: 1 / -1;
+  margin: 0 0 4px;
+  color: #b7b1a4;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 13px;
+}
+
 .scores article {
   background: #1c221f;
   border-radius: 12px;

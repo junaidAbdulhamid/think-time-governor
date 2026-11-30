@@ -218,7 +218,7 @@ export default function App() {
           </div>
           <aside className="panel">
             <h2>{caption}</h2>
-            <div className="stat"><span>Outcome</span><span>{replay.outcome}</span></div>
+            <div className="stat"><span>Episode outcome</span><span>{replay.outcome}</span></div>
             <div className="stat"><span>Tick</span><span>{frame.tick}</span></div>
             <div className="stat">
               <span>Budget</span>
@@ -229,13 +229,14 @@ export default function App() {
             <div className="stat"><span>Wood / stone</span><span>{frame.inventory.wood} / {frame.inventory.stone}</span></div>
             <div className="stat"><span>Pick</span><span>{frame.inventory.pick ? "yes" : "no"}</span></div>
             <div className="stat"><span>Score so far</span><span>{frame.score.toFixed(1)}</span></div>
-            <div className="stat"><span>Episode score</span><span>{replay.score.toFixed(1)}</span></div>
+            <div className="stat"><span>This seed</span><span>{replay.score.toFixed(1)}</span></div>
           </aside>
         </section>
       )}
 
       {summary && (
         <section className="scores" aria-label="Held-out means">
+          <p className="scores-note">Mean on seeds 1000–1023. The panel is seed 1000 only, so its score can differ.</p>
           {METHODS.map((item) => {
             const row = summary.methods[item.id];
             if (!row) return null;
