@@ -8,9 +8,9 @@ Post 1 (142 characters):
 
 @kradleai found models lose in live worlds by thinking too long or too little. I built a think-time governor that picks fast vs slow per step.
 
-Post 2 (151 characters):
+Post 2 (152 characters):
 
-Stonehold, 24 held-out seeds: governor 226.35 and shelter 24/24 in 60 ticks. Always-fast 60.6 and 0/24. Fixed medium 196.85. Always-slow 38.6 and 0/24.
+Stonehold, 24 held-out seeds: governor 226.35 and shelter 24/24 in 60 ticks. Always-fast 60.6 and 0/24. Fixed medium 196.845. Always-slow 38.6 and 0/24.
 
 Post 3 (172 characters):
 
@@ -18,6 +18,6 @@ One deeper search when lava blocks the greedy step, fast when a zombie is within
 
 ## Single post, if the thread is too much
 
-267 characters:
+268 characters:
 
-@kradleai models lose live worlds by thinking too long or too little. My think-time governor scores 226.35 vs 60.6 fast, 196.85 fixed, 38.6 slow on Stonehold (24 seeds, shelter 24/24). https://github.com/junaidAbdulhamid/think-time-governor @JamesTamplin @kelmoujahid
+@kradleai models lose live worlds by thinking too long or too little. My think-time governor scores 226.35 vs 60.6 fast, 196.845 fixed, 38.6 slow on Stonehold (24 seeds, shelter 24/24). https://github.com/junaidAbdulhamid/think-time-governor @JamesTamplin @kelmoujahid

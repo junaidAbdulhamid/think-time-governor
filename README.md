@@ -14,7 +14,7 @@ Trained for 40 episodes (seeds 0–39). Frozen. Evaluated on seeds 1000–1023, 
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Governor | 226.35 | ±0 | 24/24 | 0/24 | 0/24 | 60 | 88 | 7.81 | 0.138 |
 | Always fast | 60.6 | ±0 | 0/24 | 0/24 | 24/24 | 240 | 100 | 4.14 | 0.072 |
-| Fixed medium | 196.845 | ±1.665 | 24/24 | 0/24 | 0/24 | 154 | 64 | 131.73 | 1.526 |
+| Fixed medium | 196.845 | ±1.6654 | 24/24 | 0/24 | 0/24 | 154 | 64 | 131.73 | 1.526 |
 | Always slow | 38.6 | ±0 | 0/24 | 0/24 | 24/24 | 240 | 100 | 969.46 | 11.474 |
 
 Governor, always-fast, and always-slow each produced one score on every seed. The ±0 interval is a standard deviation of zero, not a missing error bar. Fixed medium scored 192.77 or 200.92 depending on the map's vertical shift.
