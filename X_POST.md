@@ -1,0 +1,23 @@
+# X post
+
+Do not post this for me. Measured on Stonehold, seeds 1000–1023, after 40 training episodes. Stonehold is the real-time grid stand-in in this repo. KradleBench has no public API, so the environment name below is Stonehold, not Minecraft.
+
+## Thread
+
+Post 1 (142 characters):
+
+@kradleai found models lose in live worlds by thinking too long or too little. I built a think-time governor that picks fast vs slow per step.
+
+Post 2 (151 characters):
+
+Stonehold, 24 held-out seeds: governor 226.35 and shelter 24/24 in 60 ticks. Always-fast 60.6 and 0/24. Fixed medium 196.85. Always-slow 38.6 and 0/24.
+
+Post 3 (172 characters):
+
+One deeper search when lava blocks the greedy step, fast when a zombie is within 3 tiles. https://github.com/junaidAbdulhamid/think-time-governor @JamesTamplin @kelmoujahid
+
+## Single post, if the thread is too much
+
+267 characters:
+
+@kradleai models lose live worlds by thinking too long or too little. My think-time governor scores 226.35 vs 60.6 fast, 196.85 fixed, 38.6 slow on Stonehold (24 seeds, shelter 24/24). https://github.com/junaidAbdulhamid/think-time-governor @JamesTamplin @kelmoujahid

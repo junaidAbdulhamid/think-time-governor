@@ -1,0 +1,2499 @@
+{
+  "environment": "Stonehold",
+  "env_kind": "kradlebench-stand-in",
+  "description": "Real-time grid survival. Think budgets consume world ticks before a depth-limited search returns an action. Not Minecraft and not an official KradleBench run.",
+  "max_ticks": 240,
+  "budgets": {
+    "fast": {
+      "depth": 1,
+      "ticks": 1
+    },
+    "medium": {
+      "depth": 3,
+      "ticks": 4
+    },
+    "slow": {
+      "depth": 4,
+      "ticks": 9
+    }
+  },
+  "features": [
+    "open",
+    "lava_blocked",
+    "zombie_near"
+  ],
+  "linucb_alpha": 0.8,
+  "train_episodes": 40,
+  "train_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "eval_seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019,
+    1020,
+    1021,
+    1022,
+    1023
+  ],
+  "train_seconds": 0.23,
+  "eval_seconds": 8.51,
+  "governor_pulls": {
+    "fast": 1116,
+    "medium": 42,
+    "slow": 3
+  },
+  "methods": {
+    "governor": {
+      "n": 24,
+      "mean_score": 226.35,
+      "ci95_halfwidth": 0.0,
+      "std_score": 0.0,
+      "min_score": 226.35,
+      "max_score": 226.35,
+      "shelter_rate": 1.0,
+      "death_rate": 0.0,
+      "timeout_rate": 0.0,
+      "mean_ticks": 60.0,
+      "mean_health": 88.0,
+      "mean_think_ticks_per_decision": 1.103,
+      "mean_expansions_per_decision": 7.81,
+      "mean_wall_ms_per_decision": 0.138,
+      "episodes": [
+        {
+          "seed": 1000,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 226,
+          "wall_clock_ms": 5.691,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.79,
+          "mean_wall_ms_per_decision": 0.196
+        },
+        {
+          "seed": 1001,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 227,
+          "wall_clock_ms": 3.779,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.83,
+          "mean_wall_ms_per_decision": 0.13
+        },
+        {
+          "seed": 1002,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 226,
+          "wall_clock_ms": 3.729,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.79,
+          "mean_wall_ms_per_decision": 0.129
+        },
+        {
+          "seed": 1003,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 227,
+          "wall_clock_ms": 3.736,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.83,
+          "mean_wall_ms_per_decision": 0.129
+        },
+        {
+          "seed": 1004,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 226,
+          "wall_clock_ms": 3.601,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.79,
+          "mean_wall_ms_per_decision": 0.124
+        },
+        {
+          "seed": 1005,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 227,
+          "wall_clock_ms": 3.745,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.83,
+          "mean_wall_ms_per_decision": 0.129
+        },
+        {
+          "seed": 1006,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 226,
+          "wall_clock_ms": 3.695,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.79,
+          "mean_wall_ms_per_decision": 0.127
+        },
+        {
+          "seed": 1007,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 227,
+          "wall_clock_ms": 3.722,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.83,
+          "mean_wall_ms_per_decision": 0.128
+        },
+        {
+          "seed": 1008,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 226,
+          "wall_clock_ms": 3.781,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.79,
+          "mean_wall_ms_per_decision": 0.13
+        },
+        {
+          "seed": 1009,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 227,
+          "wall_clock_ms": 3.692,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.83,
+          "mean_wall_ms_per_decision": 0.127
+        },
+        {
+          "seed": 1010,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 226,
+          "wall_clock_ms": 3.737,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.79,
+          "mean_wall_ms_per_decision": 0.129
+        },
+        {
+          "seed": 1011,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 227,
+          "wall_clock_ms": 3.635,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.83,
+          "mean_wall_ms_per_decision": 0.125
+        },
+        {
+          "seed": 1012,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 226,
+          "wall_clock_ms": 5.634,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.79,
+          "mean_wall_ms_per_decision": 0.194
+        },
+        {
+          "seed": 1013,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 227,
+          "wall_clock_ms": 3.799,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.83,
+          "mean_wall_ms_per_decision": 0.131
+        },
+        {
+          "seed": 1014,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 226,
+          "wall_clock_ms": 3.669,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.79,
+          "mean_wall_ms_per_decision": 0.127
+        },
+        {
+          "seed": 1015,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 227,
+          "wall_clock_ms": 3.691,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.83,
+          "mean_wall_ms_per_decision": 0.127
+        },
+        {
+          "seed": 1016,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 226,
+          "wall_clock_ms": 3.644,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.79,
+          "mean_wall_ms_per_decision": 0.126
+        },
+        {
+          "seed": 1017,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 227,
+          "wall_clock_ms": 3.57,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.83,
+          "mean_wall_ms_per_decision": 0.123
+        },
+        {
+          "seed": 1018,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 226,
+          "wall_clock_ms": 3.618,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.79,
+          "mean_wall_ms_per_decision": 0.125
+        },
+        {
+          "seed": 1019,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 227,
+          "wall_clock_ms": 3.77,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.83,
+          "mean_wall_ms_per_decision": 0.13
+        },
+        {
+          "seed": 1020,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 226,
+          "wall_clock_ms": 3.754,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.79,
+          "mean_wall_ms_per_decision": 0.129
+        },
+        {
+          "seed": 1021,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 227,
+          "wall_clock_ms": 3.742,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.83,
+          "mean_wall_ms_per_decision": 0.129
+        },
+        {
+          "seed": 1022,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 226,
+          "wall_clock_ms": 3.582,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.79,
+          "mean_wall_ms_per_decision": 0.124
+        },
+        {
+          "seed": 1023,
+          "method": "governor",
+          "score": 226.35,
+          "outcome": "shelter",
+          "ticks": 60,
+          "health": 88,
+          "decisions": 29,
+          "think_ticks": 32,
+          "expansions": 227,
+          "wall_clock_ms": 7.312,
+          "arm_counts": {
+            "fast": 28,
+            "medium": 1,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 7.83,
+          "mean_wall_ms_per_decision": 0.252
+        }
+      ]
+    },
+    "fast": {
+      "n": 24,
+      "mean_score": 60.6,
+      "ci95_halfwidth": 0.0,
+      "std_score": 0.0,
+      "min_score": 60.6,
+      "max_score": 60.6,
+      "shelter_rate": 0.0,
+      "death_rate": 0.0,
+      "timeout_rate": 1.0,
+      "mean_ticks": 240.0,
+      "mean_health": 100.0,
+      "mean_think_ticks_per_decision": 1.0,
+      "mean_expansions_per_decision": 4.14,
+      "mean_wall_ms_per_decision": 0.072,
+      "episodes": [
+        {
+          "seed": 1000,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 496,
+          "wall_clock_ms": 15.839,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.13,
+          "mean_wall_ms_per_decision": 0.132
+        },
+        {
+          "seed": 1001,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 497,
+          "wall_clock_ms": 7.655,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.14,
+          "mean_wall_ms_per_decision": 0.064
+        },
+        {
+          "seed": 1002,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 496,
+          "wall_clock_ms": 7.599,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.13,
+          "mean_wall_ms_per_decision": 0.063
+        },
+        {
+          "seed": 1003,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 497,
+          "wall_clock_ms": 7.667,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.14,
+          "mean_wall_ms_per_decision": 0.064
+        },
+        {
+          "seed": 1004,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 496,
+          "wall_clock_ms": 7.655,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.13,
+          "mean_wall_ms_per_decision": 0.064
+        },
+        {
+          "seed": 1005,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 497,
+          "wall_clock_ms": 7.737,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.14,
+          "mean_wall_ms_per_decision": 0.064
+        },
+        {
+          "seed": 1006,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 496,
+          "wall_clock_ms": 7.615,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.13,
+          "mean_wall_ms_per_decision": 0.063
+        },
+        {
+          "seed": 1007,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 497,
+          "wall_clock_ms": 7.663,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.14,
+          "mean_wall_ms_per_decision": 0.064
+        },
+        {
+          "seed": 1008,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 496,
+          "wall_clock_ms": 7.569,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.13,
+          "mean_wall_ms_per_decision": 0.063
+        },
+        {
+          "seed": 1009,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 497,
+          "wall_clock_ms": 7.616,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.14,
+          "mean_wall_ms_per_decision": 0.063
+        },
+        {
+          "seed": 1010,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 496,
+          "wall_clock_ms": 7.603,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.13,
+          "mean_wall_ms_per_decision": 0.063
+        },
+        {
+          "seed": 1011,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 497,
+          "wall_clock_ms": 7.606,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.14,
+          "mean_wall_ms_per_decision": 0.063
+        },
+        {
+          "seed": 1012,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 496,
+          "wall_clock_ms": 15.206,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.13,
+          "mean_wall_ms_per_decision": 0.127
+        },
+        {
+          "seed": 1013,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 497,
+          "wall_clock_ms": 7.761,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.14,
+          "mean_wall_ms_per_decision": 0.065
+        },
+        {
+          "seed": 1014,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 496,
+          "wall_clock_ms": 7.561,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.13,
+          "mean_wall_ms_per_decision": 0.063
+        },
+        {
+          "seed": 1015,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 497,
+          "wall_clock_ms": 7.587,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.14,
+          "mean_wall_ms_per_decision": 0.063
+        },
+        {
+          "seed": 1016,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 496,
+          "wall_clock_ms": 7.623,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.13,
+          "mean_wall_ms_per_decision": 0.064
+        },
+        {
+          "seed": 1017,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 497,
+          "wall_clock_ms": 7.758,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.14,
+          "mean_wall_ms_per_decision": 0.065
+        },
+        {
+          "seed": 1018,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 496,
+          "wall_clock_ms": 8.315,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.13,
+          "mean_wall_ms_per_decision": 0.069
+        },
+        {
+          "seed": 1019,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 497,
+          "wall_clock_ms": 7.505,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.14,
+          "mean_wall_ms_per_decision": 0.063
+        },
+        {
+          "seed": 1020,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 496,
+          "wall_clock_ms": 7.583,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.13,
+          "mean_wall_ms_per_decision": 0.063
+        },
+        {
+          "seed": 1021,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 497,
+          "wall_clock_ms": 7.528,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.14,
+          "mean_wall_ms_per_decision": 0.063
+        },
+        {
+          "seed": 1022,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 496,
+          "wall_clock_ms": 7.587,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.13,
+          "mean_wall_ms_per_decision": 0.063
+        },
+        {
+          "seed": 1023,
+          "method": "fast",
+          "score": 60.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 120,
+          "think_ticks": 120,
+          "expansions": 497,
+          "wall_clock_ms": 14.692,
+          "arm_counts": {
+            "fast": 120,
+            "medium": 0,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 4.14,
+          "mean_wall_ms_per_decision": 0.122
+        }
+      ]
+    },
+    "medium": {
+      "n": 24,
+      "mean_score": 196.845,
+      "ci95_halfwidth": 1.6654,
+      "std_score": 4.1626,
+      "min_score": 192.77,
+      "max_score": 200.92,
+      "shelter_rate": 1.0,
+      "death_rate": 0.0,
+      "timeout_rate": 0.0,
+      "mean_ticks": 154.0,
+      "mean_health": 64.0,
+      "mean_think_ticks_per_decision": 4.0,
+      "mean_expansions_per_decision": 131.73,
+      "mean_wall_ms_per_decision": 1.526,
+      "episodes": [
+        {
+          "seed": 1000,
+          "method": "medium",
+          "score": 192.77,
+          "outcome": "shelter",
+          "ticks": 164,
+          "health": 64,
+          "decisions": 33,
+          "think_ticks": 132,
+          "expansions": 4272,
+          "wall_clock_ms": 53.36,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 33,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 129.45,
+          "mean_wall_ms_per_decision": 1.617
+        },
+        {
+          "seed": 1001,
+          "method": "medium",
+          "score": 200.92,
+          "outcome": "shelter",
+          "ticks": 144,
+          "health": 64,
+          "decisions": 29,
+          "think_ticks": 116,
+          "expansions": 3895,
+          "wall_clock_ms": 44.274,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 29,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 134.31,
+          "mean_wall_ms_per_decision": 1.527
+        },
+        {
+          "seed": 1002,
+          "method": "medium",
+          "score": 192.77,
+          "outcome": "shelter",
+          "ticks": 164,
+          "health": 64,
+          "decisions": 33,
+          "think_ticks": 132,
+          "expansions": 4272,
+          "wall_clock_ms": 49.119,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 33,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 129.45,
+          "mean_wall_ms_per_decision": 1.488
+        },
+        {
+          "seed": 1003,
+          "method": "medium",
+          "score": 200.92,
+          "outcome": "shelter",
+          "ticks": 144,
+          "health": 64,
+          "decisions": 29,
+          "think_ticks": 116,
+          "expansions": 3895,
+          "wall_clock_ms": 43.907,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 29,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 134.31,
+          "mean_wall_ms_per_decision": 1.514
+        },
+        {
+          "seed": 1004,
+          "method": "medium",
+          "score": 192.77,
+          "outcome": "shelter",
+          "ticks": 164,
+          "health": 64,
+          "decisions": 33,
+          "think_ticks": 132,
+          "expansions": 4272,
+          "wall_clock_ms": 48.93,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 33,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 129.45,
+          "mean_wall_ms_per_decision": 1.483
+        },
+        {
+          "seed": 1005,
+          "method": "medium",
+          "score": 200.92,
+          "outcome": "shelter",
+          "ticks": 144,
+          "health": 64,
+          "decisions": 29,
+          "think_ticks": 116,
+          "expansions": 3895,
+          "wall_clock_ms": 44.426,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 29,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 134.31,
+          "mean_wall_ms_per_decision": 1.532
+        },
+        {
+          "seed": 1006,
+          "method": "medium",
+          "score": 192.77,
+          "outcome": "shelter",
+          "ticks": 164,
+          "health": 64,
+          "decisions": 33,
+          "think_ticks": 132,
+          "expansions": 4272,
+          "wall_clock_ms": 50.837,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 33,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 129.45,
+          "mean_wall_ms_per_decision": 1.541
+        },
+        {
+          "seed": 1007,
+          "method": "medium",
+          "score": 200.92,
+          "outcome": "shelter",
+          "ticks": 144,
+          "health": 64,
+          "decisions": 29,
+          "think_ticks": 116,
+          "expansions": 3895,
+          "wall_clock_ms": 44.321,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 29,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 134.31,
+          "mean_wall_ms_per_decision": 1.528
+        },
+        {
+          "seed": 1008,
+          "method": "medium",
+          "score": 192.77,
+          "outcome": "shelter",
+          "ticks": 164,
+          "health": 64,
+          "decisions": 33,
+          "think_ticks": 132,
+          "expansions": 4272,
+          "wall_clock_ms": 49.08,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 33,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 129.45,
+          "mean_wall_ms_per_decision": 1.487
+        },
+        {
+          "seed": 1009,
+          "method": "medium",
+          "score": 200.92,
+          "outcome": "shelter",
+          "ticks": 144,
+          "health": 64,
+          "decisions": 29,
+          "think_ticks": 116,
+          "expansions": 3895,
+          "wall_clock_ms": 45.27,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 29,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 134.31,
+          "mean_wall_ms_per_decision": 1.561
+        },
+        {
+          "seed": 1010,
+          "method": "medium",
+          "score": 192.77,
+          "outcome": "shelter",
+          "ticks": 164,
+          "health": 64,
+          "decisions": 33,
+          "think_ticks": 132,
+          "expansions": 4272,
+          "wall_clock_ms": 48.624,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 33,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 129.45,
+          "mean_wall_ms_per_decision": 1.473
+        },
+        {
+          "seed": 1011,
+          "method": "medium",
+          "score": 200.92,
+          "outcome": "shelter",
+          "ticks": 144,
+          "health": 64,
+          "decisions": 29,
+          "think_ticks": 116,
+          "expansions": 3895,
+          "wall_clock_ms": 44.219,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 29,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 134.31,
+          "mean_wall_ms_per_decision": 1.525
+        },
+        {
+          "seed": 1012,
+          "method": "medium",
+          "score": 192.77,
+          "outcome": "shelter",
+          "ticks": 164,
+          "health": 64,
+          "decisions": 33,
+          "think_ticks": 132,
+          "expansions": 4272,
+          "wall_clock_ms": 55.938,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 33,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 129.45,
+          "mean_wall_ms_per_decision": 1.695
+        },
+        {
+          "seed": 1013,
+          "method": "medium",
+          "score": 200.92,
+          "outcome": "shelter",
+          "ticks": 144,
+          "health": 64,
+          "decisions": 29,
+          "think_ticks": 116,
+          "expansions": 3895,
+          "wall_clock_ms": 44.076,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 29,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 134.31,
+          "mean_wall_ms_per_decision": 1.52
+        },
+        {
+          "seed": 1014,
+          "method": "medium",
+          "score": 192.77,
+          "outcome": "shelter",
+          "ticks": 164,
+          "health": 64,
+          "decisions": 33,
+          "think_ticks": 132,
+          "expansions": 4272,
+          "wall_clock_ms": 48.385,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 33,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 129.45,
+          "mean_wall_ms_per_decision": 1.466
+        },
+        {
+          "seed": 1015,
+          "method": "medium",
+          "score": 200.92,
+          "outcome": "shelter",
+          "ticks": 144,
+          "health": 64,
+          "decisions": 29,
+          "think_ticks": 116,
+          "expansions": 3895,
+          "wall_clock_ms": 44.341,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 29,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 134.31,
+          "mean_wall_ms_per_decision": 1.529
+        },
+        {
+          "seed": 1016,
+          "method": "medium",
+          "score": 192.77,
+          "outcome": "shelter",
+          "ticks": 164,
+          "health": 64,
+          "decisions": 33,
+          "think_ticks": 132,
+          "expansions": 4272,
+          "wall_clock_ms": 48.831,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 33,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 129.45,
+          "mean_wall_ms_per_decision": 1.48
+        },
+        {
+          "seed": 1017,
+          "method": "medium",
+          "score": 200.92,
+          "outcome": "shelter",
+          "ticks": 144,
+          "health": 64,
+          "decisions": 29,
+          "think_ticks": 116,
+          "expansions": 3895,
+          "wall_clock_ms": 44.627,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 29,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 134.31,
+          "mean_wall_ms_per_decision": 1.539
+        },
+        {
+          "seed": 1018,
+          "method": "medium",
+          "score": 192.77,
+          "outcome": "shelter",
+          "ticks": 164,
+          "health": 64,
+          "decisions": 33,
+          "think_ticks": 132,
+          "expansions": 4272,
+          "wall_clock_ms": 48.771,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 33,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 129.45,
+          "mean_wall_ms_per_decision": 1.478
+        },
+        {
+          "seed": 1019,
+          "method": "medium",
+          "score": 200.92,
+          "outcome": "shelter",
+          "ticks": 144,
+          "health": 64,
+          "decisions": 29,
+          "think_ticks": 116,
+          "expansions": 3895,
+          "wall_clock_ms": 44.335,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 29,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 134.31,
+          "mean_wall_ms_per_decision": 1.529
+        },
+        {
+          "seed": 1020,
+          "method": "medium",
+          "score": 192.77,
+          "outcome": "shelter",
+          "ticks": 164,
+          "health": 64,
+          "decisions": 33,
+          "think_ticks": 132,
+          "expansions": 4272,
+          "wall_clock_ms": 48.805,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 33,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 129.45,
+          "mean_wall_ms_per_decision": 1.479
+        },
+        {
+          "seed": 1021,
+          "method": "medium",
+          "score": 200.92,
+          "outcome": "shelter",
+          "ticks": 144,
+          "health": 64,
+          "decisions": 29,
+          "think_ticks": 116,
+          "expansions": 3895,
+          "wall_clock_ms": 44.096,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 29,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 134.31,
+          "mean_wall_ms_per_decision": 1.521
+        },
+        {
+          "seed": 1022,
+          "method": "medium",
+          "score": 192.77,
+          "outcome": "shelter",
+          "ticks": 164,
+          "health": 64,
+          "decisions": 33,
+          "think_ticks": 132,
+          "expansions": 4272,
+          "wall_clock_ms": 48.54,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 33,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 129.45,
+          "mean_wall_ms_per_decision": 1.471
+        },
+        {
+          "seed": 1023,
+          "method": "medium",
+          "score": 200.92,
+          "outcome": "shelter",
+          "ticks": 144,
+          "health": 64,
+          "decisions": 29,
+          "think_ticks": 116,
+          "expansions": 3895,
+          "wall_clock_ms": 48.292,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 29,
+            "slow": 0
+          },
+          "mean_expansions_per_decision": 134.31,
+          "mean_wall_ms_per_decision": 1.665
+        }
+      ]
+    },
+    "slow": {
+      "n": 24,
+      "mean_score": 38.6,
+      "ci95_halfwidth": 0.0,
+      "std_score": 0.0,
+      "min_score": 38.6,
+      "max_score": 38.6,
+      "shelter_rate": 0.0,
+      "death_rate": 0.0,
+      "timeout_rate": 1.0,
+      "mean_ticks": 240.0,
+      "mean_health": 100.0,
+      "mean_think_ticks_per_decision": 9.0,
+      "mean_expansions_per_decision": 969.46,
+      "mean_wall_ms_per_decision": 11.474,
+      "episodes": [
+        {
+          "seed": 1000,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23205,
+          "wall_clock_ms": 283.805,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 966.88,
+          "mean_wall_ms_per_decision": 11.825
+        },
+        {
+          "seed": 1001,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23329,
+          "wall_clock_ms": 277.422,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 972.04,
+          "mean_wall_ms_per_decision": 11.559
+        },
+        {
+          "seed": 1002,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23205,
+          "wall_clock_ms": 273.023,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 966.88,
+          "mean_wall_ms_per_decision": 11.376
+        },
+        {
+          "seed": 1003,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23329,
+          "wall_clock_ms": 274.284,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 972.04,
+          "mean_wall_ms_per_decision": 11.429
+        },
+        {
+          "seed": 1004,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23205,
+          "wall_clock_ms": 275.167,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 966.88,
+          "mean_wall_ms_per_decision": 11.465
+        },
+        {
+          "seed": 1005,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23329,
+          "wall_clock_ms": 275.393,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 972.04,
+          "mean_wall_ms_per_decision": 11.475
+        },
+        {
+          "seed": 1006,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23205,
+          "wall_clock_ms": 274.564,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 966.88,
+          "mean_wall_ms_per_decision": 11.44
+        },
+        {
+          "seed": 1007,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23329,
+          "wall_clock_ms": 279.937,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 972.04,
+          "mean_wall_ms_per_decision": 11.664
+        },
+        {
+          "seed": 1008,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23205,
+          "wall_clock_ms": 273.83,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 966.88,
+          "mean_wall_ms_per_decision": 11.41
+        },
+        {
+          "seed": 1009,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23329,
+          "wall_clock_ms": 273.864,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 972.04,
+          "mean_wall_ms_per_decision": 11.411
+        },
+        {
+          "seed": 1010,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23205,
+          "wall_clock_ms": 274.417,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 966.88,
+          "mean_wall_ms_per_decision": 11.434
+        },
+        {
+          "seed": 1011,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23329,
+          "wall_clock_ms": 273.304,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 972.04,
+          "mean_wall_ms_per_decision": 11.388
+        },
+        {
+          "seed": 1012,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23205,
+          "wall_clock_ms": 282.839,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 966.88,
+          "mean_wall_ms_per_decision": 11.785
+        },
+        {
+          "seed": 1013,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23329,
+          "wall_clock_ms": 279.372,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 972.04,
+          "mean_wall_ms_per_decision": 11.64
+        },
+        {
+          "seed": 1014,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23205,
+          "wall_clock_ms": 273.428,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 966.88,
+          "mean_wall_ms_per_decision": 11.393
+        },
+        {
+          "seed": 1015,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23329,
+          "wall_clock_ms": 272.318,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 972.04,
+          "mean_wall_ms_per_decision": 11.347
+        },
+        {
+          "seed": 1016,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23205,
+          "wall_clock_ms": 272.16,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 966.88,
+          "mean_wall_ms_per_decision": 11.34
+        },
+        {
+          "seed": 1017,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23329,
+          "wall_clock_ms": 275.509,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 972.04,
+          "mean_wall_ms_per_decision": 11.48
+        },
+        {
+          "seed": 1018,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23205,
+          "wall_clock_ms": 274.643,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 966.88,
+          "mean_wall_ms_per_decision": 11.443
+        },
+        {
+          "seed": 1019,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23329,
+          "wall_clock_ms": 273.025,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 972.04,
+          "mean_wall_ms_per_decision": 11.376
+        },
+        {
+          "seed": 1020,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23205,
+          "wall_clock_ms": 272.792,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 966.88,
+          "mean_wall_ms_per_decision": 11.366
+        },
+        {
+          "seed": 1021,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23329,
+          "wall_clock_ms": 272.306,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 972.04,
+          "mean_wall_ms_per_decision": 11.346
+        },
+        {
+          "seed": 1022,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23205,
+          "wall_clock_ms": 271.632,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 966.88,
+          "mean_wall_ms_per_decision": 11.318
+        },
+        {
+          "seed": 1023,
+          "method": "slow",
+          "score": 38.6,
+          "outcome": "timeout",
+          "ticks": 240,
+          "health": 100,
+          "decisions": 24,
+          "think_ticks": 216,
+          "expansions": 23329,
+          "wall_clock_ms": 279.87,
+          "arm_counts": {
+            "fast": 0,
+            "medium": 0,
+            "slow": 24
+          },
+          "mean_expansions_per_decision": 972.04,
+          "mean_wall_ms_per_decision": 11.661
+        }
+      ]
+    }
+  },
+  "governor_context_mix": {
+    "open": {
+      "fast": 624,
+      "medium": 0,
+      "slow": 0
+    },
+    "lava_blocked": {
+      "fast": 0,
+      "medium": 24,
+      "slow": 0
+    },
+    "zombie_near": {
+      "fast": 48,
+      "medium": 0,
+      "slow": 0
+    }
+  },
+  "training_history": [
+    {
+      "episode": 1,
+      "seed": 0,
+      "score": 206.2,
+      "outcome": "shelter",
+      "ticks": 83,
+      "arm_counts": {
+        "fast": 27,
+        "medium": 4,
+        "slow": 1
+      }
+    },
+    {
+      "episode": 2,
+      "seed": 1,
+      "score": 197.49,
+      "outcome": "shelter",
+      "ticks": 69,
+      "arm_counts": {
+        "fast": 25,
+        "medium": 0,
+        "slow": 2
+      }
+    },
+    {
+      "episode": 3,
+      "seed": 2,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 4,
+      "seed": 3,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 5,
+      "seed": 4,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 6,
+      "seed": 5,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 7,
+      "seed": 6,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 8,
+      "seed": 7,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 9,
+      "seed": 8,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 10,
+      "seed": 9,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 11,
+      "seed": 10,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 12,
+      "seed": 11,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 13,
+      "seed": 12,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 14,
+      "seed": 13,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 15,
+      "seed": 14,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 16,
+      "seed": 15,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 17,
+      "seed": 16,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 18,
+      "seed": 17,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 19,
+      "seed": 18,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 20,
+      "seed": 19,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 21,
+      "seed": 20,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 22,
+      "seed": 21,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 23,
+      "seed": 22,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 24,
+      "seed": 23,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 25,
+      "seed": 24,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 26,
+      "seed": 25,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 27,
+      "seed": 26,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 28,
+      "seed": 27,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 29,
+      "seed": 28,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 30,
+      "seed": 29,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 31,
+      "seed": 30,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 32,
+      "seed": 31,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 33,
+      "seed": 32,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 34,
+      "seed": 33,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 35,
+      "seed": 34,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 36,
+      "seed": 35,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 37,
+      "seed": 36,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 38,
+      "seed": 37,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 39,
+      "seed": 38,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    },
+    {
+      "episode": 40,
+      "seed": 39,
+      "score": 226.35,
+      "outcome": "shelter",
+      "ticks": 60,
+      "arm_counts": {
+        "fast": 28,
+        "medium": 1,
+        "slow": 0
+      }
+    }
+  ]
+}

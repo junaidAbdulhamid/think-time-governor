@@ -1,0 +1,30 @@
+[project]
+name = "think-time-governor"
+version = "0.1.0"
+description = "Per-step think-time governor for real-time survival agents. A KradleBench stand-in."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "Junaid Abdulhamid"}]
+dependencies = [
+  "numpy>=1.26",
+  "matplotlib>=3.8",
+  "pillow>=10.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+ttg-eval = "ttg.experiment:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
