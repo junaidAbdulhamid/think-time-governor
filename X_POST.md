@@ -1,6 +1,6 @@
 # X post
 
-Do not post this for me. Measured on Stonehold, seeds 1000–1023, after 40 training episodes. Stonehold is the real-time grid stand-in in this repo. KradleBench has no public API, so the environment name below is Stonehold, not Minecraft.
+Do not post this for me. Measured on Stonehold, seeds 1000–1023, after 40 training episodes. Stonehold is the real-time grid stand-in in this repo. It is not Minecraft and it is not a KradleBench score. KradleBench has no public API. No LLM was used: the planner is depth-limited search and the governor is LinUCB. The numbers below are 24-seed means. A single seed can differ (seed 1000 fixed-medium is 192.77; the 24-seed mean is 196.845).
 
 ## Thread
 
